@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://taymrs.github.io/renda-extra-odr/sitemap.xml
